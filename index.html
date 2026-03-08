@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Homie Cozie Coffee & Kitchen - Tempat pulang paling nyaman untuk makan, ngopi, dan menikmati live music di Jakarta Timur."
+    />
+    <title>Homie Cozie Coffee & Kitchen | Homey, Cozy, & Live Music</title>
+
+    <!-- Fonts: Outfit and Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <a href="#" class="logo">Homie Cozie</a>
+        <button class="mobile-menu-btn" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#about">Tentang Kami</a></li>
+          <li><a href="#events">Live Music</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#reservation">Reservasi</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section (ATTENTION) -->
+    <header id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 class="fade-in-up">
+          Tempat Pulang Paling Nyaman<br />untuk Makan, Ngopi, dan Musik
+        </h1>
+        <p class="fade-in-up delay-1">
+          Live Music rutin, Menu Nusantara unik, dan suasana yang bikin betah
+          berlama-lama.
+        </p>
+        <div class="hero-buttons fade-in-up delay-2">
+          <a href="#events" class="btn btn-primary">Lihat Jadwal Live Music</a>
+          <a href="#reservation" class="btn btn-outline">Reservasi Meja</a>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="arrow">↓</div>
+      </div>
+    </header>
+
+    <!-- About Section (INTEREST) -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image reveal-on-scroll">
+            <!-- Real Image -->
+            <img
+              src="assets/images/about.png"
+              alt="Suasana Homie Cozie yang Nyaman"
+              class="reveal-on-scroll from-left"
+              style="
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: var(--radius-lg);
+              "
+            />
+          </div>
+          <div class="about-text reveal-on-scroll from-right">
+            <h2 style="margin-top: 1rem">
+              Lebih Dari Sekadar Cafe,<br />Ini Adalah Rumah Kedua Anda
+            </h2>
+            <p>
+              Di tengah hiruk pikuk Jakarta Timur, Homie Cozie hadir sebagai
+              oase ketenangan. Konsep kami sederhana: menghadirkan kehangatan
+              rumah dengan sentuhan profesional.
+            </p>
+            <p>
+              Baik untuk kerja, nongkrong bareng komunitas, atau
+              <em>quality time</em> bersama keluarga, kami menyediakan ruang
+              yang nyaman, makanan nusantara yang menggugah selera, dan hiburan
+              live music yang menghidupkan suasana.
+            </p>
+            <div class="features-list">
+              <div class="feature-item">
+                <span class="icon">🏠</span>
+                <span>Homey Ambience</span>
+              </div>
+              <div class="feature-item">
+                <span class="icon">🎵</span>
+                <span>Live Music Rutin</span>
+              </div>
+              <div class="feature-item">
+                <span class="icon">🍲</span>
+                <span>Menu Nusantara</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Music Section (INTEREST/DESIRE) -->
+    <section id="events" class="section events">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2>Live Music Minggu Ini</h2>
+          <p>Nikmati santapan lezat ditemani alunan musik terbaik.</p>
+        </div>
+
+        <!-- Dynamic Event Container -->
+        <div id="event-container" class="event-grid">
+          <!-- Javascript will populate this based on date, otherwise show fallback -->
+          <div class="event-card fallback-event reveal-on-scroll from-left">
+            <div class="event-date">
+              <span class="day">Jumat</span>
+              <span class="date">Malam Ini</span>
+            </div>
+            <div class="event-details">
+              <h3>Acoustic Night</h3>
+              <p>Pop & Jazz Hits</p>
+              <span class="time">19:00 - 22:00 WIB</span>
+            </div>
+            <a href="#reservation" class="btn btn-sm">Book Table</a>
+          </div>
+          <div class="event-card fallback-event reveal-on-scroll from-right">
+            <div class="event-date">
+              <span class="day">Sabtu</span>
+              <span class="date">Besok</span>
+            </div>
+            <div class="event-details">
+              <h3>Saturday Vibes</h3>
+              <p>Top 40 & Sing Along</p>
+              <span class="time">19:30 - 23:00 WIB</span>
+            </div>
+            <a href="#reservation" class="btn btn-sm">Book Table</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section (DESIRE) -->
+    <section id="menu" class="section menu">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2>Cita Rasa Nusantara</h2>
+          <p>Menu unggulan yang wajib Anda coba saat berkunjung.</p>
+        </div>
+
+        <!-- Menu Tabs -->
+        <div class="menu-tabs reveal-on-scroll zoom-in">
+          <button class="tab-btn active" data-tab="makanan">
+            Makanan Berat
+          </button>
+          <button class="tab-btn" data-tab="snacks">Snacks</button>
+          <button class="tab-btn" data-tab="minuman">Minuman</button>
+        </div>
+
+        <!-- Tab Content: Makanan -->
+        <div id="makanan" class="menu-grid active">
+          <!-- Menu Item 1: Nasi Pontianak with Real Image -->
+          <div class="menu-card reveal-on-scroll">
+            <div
+              class="menu-img-container"
+              style="height: 250px; overflow: hidden"
+            >
+              <img
+                src="assets/images/menu-nasi.png"
+                alt="Nasi Pontianak"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Nasi Pontianak</h3>
+                <span class="badge">Favorit</span>
+              </div>
+              <p>
+                Nasi gurih dengan topping melimpah, disajikan dengan sambal khas
+                yang bikin nagih.
+              </p>
+            </div>
+          </div>
+          <div class="menu-card reveal-on-scroll delay-1">
+            <div
+              class="menu-img-container"
+              style="height: 250px; overflow: hidden"
+            >
+              <img
+                src="assets/images/menu-miegodog.png"
+                alt="Mie Godog Jawa"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Mie Godog Jawa</h3>
+                <span class="badge">Best Seller</span>
+              </div>
+              <p>
+                Mie kuah kental dengan telur bebek dan suwiran ayam kampung,
+                hangat dan gurih.
+              </p>
+            </div>
+          </div>
+          <div class="menu-card reveal-on-scroll delay-2">
+            <div
+              class="menu-img-container"
+              style="height: 250px; overflow: hidden"
+            >
+              <img
+                src="assets/images/menu-nasigoreng.png"
+                alt="Nasi Goreng Kampung"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Nasi Goreng Kampung</h3>
+              </div>
+              <p>
+                Nasi goreng tradisional dengan ikan teri medan dan pete
+                (opsional), aroma smokey yang khas.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab Content: Snacks -->
+        <div id="snacks" class="menu-grid">
+          <div class="menu-card reveal-on-scroll">
+            <div
+              class="menu-img-container"
+              style="height: 250px; overflow: hidden"
+            >
+              <img
+                src="assets/images/menu-snack.png"
+                alt="Cozie Platter"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Cozie Platter</h3>
+                <span class="badge">Share</span>
+              </div>
+              <p>
+                Mix platter berisi sosis, kentang goreng, dan wings dengan saus
+                barbeque spesial.
+              </p>
+            </div>
+          </div>
+          <div class="menu-card reveal-on-scroll delay-1">
+            <div
+              class="menu-img-container"
+              style="height: 250px; overflow: hidden"
+            >
+              <img
+                src="assets/images/menu-pisang.png"
+                alt="Pisang Goreng Keju"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Pisang Goreng Keju</h3>
+              </div>
+              <p>
+                Pisang kepok manis digoreng crispy dengan topping keju melimpah
+                dan susu kental manis.
+              </p>
+            </div>
+          </div>
+          <div class="menu-card reveal-on-scroll delay-2">
+            <div
+              class="menu-img-container"
+              style="height: 250px; overflow: hidden"
+            >
+              <img
+                src="assets/images/menu-tahu.png"
+                alt="Tahu Walik Banyuwangi"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Tahu Walik Banyuwangi</h3>
+              </div>
+              <p>
+                Tahu goreng renyah dengan isian adonan daging ayam, dicocol
+                sambal kecap pedas.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab Content: Minuman -->
+        <div id="minuman" class="menu-grid">
+          <div class="menu-card reveal-on-scroll">
+            <div
+              class="menu-img-container"
+              style="height: 250px; overflow: hidden"
+            >
+              <img
+                src="assets/images/menu-coffee.png"
+                alt="Iced Coffee Latte"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Iced Coffee Cozie</h3>
+                <span class="badge">Signature</span>
+              </div>
+              <p>
+                Kopi susu gula aren khas Homie Cozie. Creamy, manis pas, dan
+                nendang kopinya.
+              </p>
+            </div>
+          </div>
+          <div class="menu-card reveal-on-scroll delay-1">
+            <div
+              class="menu-img-container"
+              style="height: 250px; overflow: hidden"
+            >
+              <img
+                src="assets/images/menu-tehsereh.png"
+                alt="Teh Sereh Jahe"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Teh Sereh Jahe</h3>
+                <span class="badge">Healthy</span>
+              </div>
+              <p>
+                Minuman hangat menenangkan, perpaduan sempurna rempah alami
+                untuk relaksasi.
+              </p>
+            </div>
+          </div>
+          <div class="menu-card reveal-on-scroll delay-2">
+            <div
+              class="menu-img-container"
+              style="height: 250px; overflow: hidden"
+            >
+              <img
+                src="assets/images/menu-matcha.png"
+                alt="Matcha Latte"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="menu-info">
+              <div class="menu-header">
+                <h3>Matcha Latte</h3>
+              </div>
+              <p>
+                Premium matcha Jepang dengan susu segar. Tersedia panas atau
+                dingin.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="text-center menu-btn-container"
+          style="margin-top: 60px; position: relative; z-index: 5"
+        >
+          <a
+            style="margin-top: 4rem"
+            href="#reservation"
+            class="btn btn-outline"
+            >Lihat Menu Lengkap di Lokasi</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Parallax Experience Section (NEW) -->
+    <section class="parallax-section">
+      <div
+        class="parallax-bg"
+        style="background-image: url('assets/images/hero.png')"
+      ></div>
+      <div class="overlay"></div>
+      <div class="container text-center parallax-content">
+        <h2 class="reveal-on-scroll">Vibe Malam yang Tak Terlupakan</h2>
+        <p class="reveal-on-scroll delay-1">
+          Nikmati Live Music akustik setiap Jumat & Sabtu malam.<br />Suasana
+          hangat, kopi nikmat, dan musik yang menyentuh hati.
+        </p>
+        <a
+          style="margin-bottom: 2rem"
+          href="#reservation"
+          class="btn btn-primary reveal-on-scroll delay-2"
+          >Reservasi Spot Terbaik</a
+        >
+      </div>
+    </section>
+
+    <!-- Social Proof (DESIRE) -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="testimonial-card reveal-on-scroll zoom-in">
+          <div class="stars">★★★★★</div>
+          <blockquote>
+            "Tempatnya beneran cozy banget! Makanannya enak, harganya masuk
+            akal, dan live music-nya asik parah. Fix jadi basecamp baru."
+          </blockquote>
+          <cite>— Rizky & Sarah, Pengunjung Setia</cite>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Section (ACTION) -->
+    <section id="reservation" class="section reservation">
+      <div class="container">
+        <div class="reservation-box reveal-on-scroll">
+          <div class="reservation-text">
+            <h2>Amankan Meja Favoritmu</h2>
+            <p>
+              Jangan sampai kehabisan tempat saat live music. Reservasi mudah
+              via WhatsApp sekarang.
+            </p>
+            <ul class="connect-list">
+              <li>✅ Respon Cepat</li>
+              <li>✅ Bisa Request Posisi Meja</li>
+              <li>✅ Tanpa Biaya Reservasi</li>
+            </ul>
+          </div>
+          <div class="reservation-form-wrapper">
+            <form id="wa-form" class="wa-form">
+              <div class="form-group">
+                <label for="name">Nama Lengkap</label>
+                <input
+                  type="text"
+                  id="name"
+                  placeholder="Contoh: Budi Santoso"
+                  required
+                />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="date">Tanggal</label>
+                  <input type="date" id="date" required />
+                </div>
+                <div class="form-group">
+                  <label for="time">Jam</label>
+                  <select id="time" required>
+                    <option value="">Pilih Jam</option>
+                    <option value="16:00">16:00</option>
+                    <option value="17:00">17:00</option>
+                    <option value="18:00">18:00</option>
+                    <option value="19:00">19:00 (Live Music)</option>
+                    <option value="20:00">20:00 (Live Music)</option>
+                    <option value="21:00">21:00</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="pax">Jumlah Orang</label>
+                <input
+                  type="number"
+                  id="pax"
+                  min="1"
+                  max="20"
+                  placeholder="2"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="event">Event (Opsional)</label>
+                <select id="event">
+                  <option value="">Tidak ada khusus</option>
+                  <option value="Live Music">Live Music</option>
+                  <option value="Ulang Tahun">Acara Ulang Tahun</option>
+                  <option value="Meeting">Meeting / Kerja</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-whatsapp">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  style="margin-right: 8px"
+                >
+                  <path
+                    d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.592 2.654-.696c1.005.572 1.973.843 3.037.843 3.144 0 5.708-2.586 5.708-5.766.001-3.179-2.564-5.766-5.739-5.766zM12 4.156c4.291 0 7.769 3.478 7.769 7.768 0 4.291-3.478 7.768-7.769 7.768-1.745 0-3.323-.574-4.577-1.528l-4.135 1.084 1.107-4.025c-1.096-1.393-1.685-3.08-1.685-4.877C2.71 8.046 6.879 4.156 12 4.156z"
+                  />
+                </svg>
+                Kirim ke WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="section location">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2>Lokasi Kami</h2>
+          <p>Singgah dan rasakan kenyamanan di rumah kedua Anda.</p>
+        </div>
+
+        <div class="location-card reveal-on-scroll zoom-in">
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.650186772372!2d106.8633753749911!3d-6.309604993679869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69ed79275037d3%3A0x6b43229b0572da0!2sPasar%20Rebo!5e0!3m2!1sid!2sid!4v1706256000000!5m2!1sid!2sid"
+              width="100%"
+              height="100%"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+          <div class="location-details">
+            <div class="detail-item">
+              <div class="icon-box">📍</div>
+              <div>
+                <h3>Alamat</h3>
+                <p>
+                  Jl. Raya Bogor No. KM 28, Pasar Rebo<br />Jakarta Timur, DKI
+                  Jakarta
+                </p>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="icon-box">🕒</div>
+              <div>
+                <h3>Jam Operasional</h3>
+                <p>
+                  Senin - Jumat: 10:00 - 22:00 WIB<br />Sabtu - Minggu: 09:00 -
+                  23:00 WIB
+                </p>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="icon-box">📞</div>
+              <div>
+                <h3>Kontak</h3>
+                <p>+62 812-3456-7890<br />hello@homiecozie.com</p>
+              </div>
+            </div>
+            <a
+              href="https://maps.google.com"
+              target="_blank"
+              class="btn btn-primary mt-4"
+              style="width: 100%; text-align: center"
+              >Petunjuk Arah</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3>Homie Cozie</h3>
+            <p>Coffee & Kitchen</p>
+          </div>
+          <div class="footer-location">
+            <h4>Lokasi</h4>
+            <p>Pasar Rebo, Jakarta Timur</p>
+            <a href="https://maps.google.com" target="_blank" class="map-link"
+              >Lihat di Google Maps</a
+            >
+          </div>
+          <div class="footer-hours">
+            <h4>Jam Buka</h4>
+            <p>Senin - Minggu</p>
+            <p>10:00 - 23:00 WIB</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Homie Cozie Coffee & Kitchen. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

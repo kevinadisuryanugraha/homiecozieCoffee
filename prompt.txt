@@ -1,0 +1,197 @@
+Anda adalah Senior UI/UX Designer, Frontend Developer, dan Digital Marketing Strategist profesional.
+
+Buatkan WEBSITE LANDING PAGE untuk brand:
+
+Nama: Homie Cozie Coffee & Kitchen  
+Kategori: Cafe & Kitchen – Homey & Cozy Concept  
+Lokasi: Jakarta Timur (Pasar Rebo)  
+Ciri Khas: Live Music rutin, menu Nusantara unik, suasana seperti di rumah  
+Target Market: Anak muda, pasangan, keluarga, komunitas, penikmat live music
+
+==================================================
+TUJUAN WEBSITE
+==================================================
+1. Mengganti peran Linktree menjadi website utama
+2. Memudahkan pengunjung melihat:
+   - Jadwal Live Music
+   - Menu Nusantara unggulan
+   - Reservasi meja saat event
+3. Meningkatkan reservasi saat Live Music
+4. Memberikan kesan profesional, hangat, dan terpercaya
+
+Gunakan BAHASA INDONESIA yang:
+- Profesional
+- Hangat
+- Persuasif
+- Mudah dipahami semua kalangan
+
+==================================================
+KONSEP VISUAL & BRANDING
+==================================================
+- Kesan utama: homey, cozy, hangat, seperti “pulang ke rumah”
+- Gaya visual: natural, kayu, tanaman, cahaya hangat
+- Warna dominan: krem, coklat kayu, hijau daun, putih hangat
+- Tipografi bersih & ramah dibaca
+- Banyak foto ambience asli + makanan
+- Animasi lembut dan smooth (tidak agresif)
+
+==================================================
+STRUKTUR & FITUR LANDING PAGE
+==================================================
+
+--------------------------------------------------
+1. HERO SECTION (KESAN PERTAMA)
+--------------------------------------------------
+- Hero image/video suasana cafe + live music
+- Headline emosional, contoh:
+  “Tempat Pulang Paling Nyaman untuk Makan, Ngopi, dan Musik”
+- Subheadline:
+  “Live Music, Menu Nusantara, dan suasana yang bikin betah”
+- CTA utama:
+  [Lihat Jadwal Live Music]
+  [Reservasi Meja]
+
+Animasi:
+- Fade-in text
+- Button hover micro interaction
+- Smooth scroll indicator
+
+--------------------------------------------------
+2. TENTANG HOMIE COZIE
+--------------------------------------------------
+- Cerita singkat tentang konsep “rasa rumah”
+- Tekankan:
+  - Bukan sekadar cafe
+  - Tempat berkumpul & bersantai
+  - Musik sebagai bagian dari pengalaman
+- Layout teks + foto ambience
+
+--------------------------------------------------
+3. FITUR JADWAL EVENT (FITUR UTAMA)
+--------------------------------------------------
+Section khusus “Live Music Minggu Ini”
+
+Fungsi:
+- Menampilkan jadwal otomatis berdasarkan minggu berjalan
+- Setiap event menampilkan:
+  - Poster event
+  - Hari & tanggal
+  - Jam tampil
+  - Nama performer/band
+  - Genre musik
+- Tombol CTA di setiap event:
+  [Reservasi Meja untuk Event Ini]
+
+Konsep:
+- Card-based layout
+- Highlight event terdekat
+- Jika tidak ada event:
+  tampilkan “Tidak ada live music minggu ini”
+
+--------------------------------------------------
+4. VISUAL MENU NUSANTARA (BESAR & MENGGODA)
+--------------------------------------------------
+Bukan list teks, tapi visual storytelling makanan
+
+Tampilkan menu unggulan seperti:
+- Nasi Pontianak
+- Teh Sereh Jahe
+- Menu khas rumahan lainnya
+
+Setiap menu berisi:
+- Foto profesional
+- Nama menu
+- Deskripsi menggugah (aroma, rasa, suasana)
+- Tag: “Menu Nusantara”, “Favorit”, “Rekomendasi”
+
+Interaksi:
+- Hover zoom
+- Klik membuka detail menu (modal)
+
+--------------------------------------------------
+5. LIVE MUSIC EXPERIENCE
+--------------------------------------------------
+- Foto/video suasana live music
+- Highlight suasana malam
+- Copywriting emosional:
+  “Makan enak ditemani musik, tanpa harus ribet”
+
+--------------------------------------------------
+6. SISTEM RESERVASI VIA WHATSAPP (RAPI & SIAP ADMIN)
+--------------------------------------------------
+Ganti Linktree dengan tombol WhatsApp pintar
+
+Format pesan WhatsApp otomatis:
+- Nama:
+- Tanggal:
+- Jam:
+- Jumlah orang:
+- Event (jika ada):
+
+Contoh teks WA:
+“Halo Homie Cozie, saya ingin reservasi:
+Nama:
+Tanggal:
+Jam:
+Jumlah orang:
+Untuk event: Live Music (Nama Band)”
+
+CTA:
+[Reservasi Meja Sekarang]
+
+--------------------------------------------------
+7. TESTIMONI & SOCIAL PROOF
+--------------------------------------------------
+- Rating Google
+- Kutipan review pelanggan
+- Foto ambience sebagai pendukung
+
+--------------------------------------------------
+8. LOKASI & KONTAK
+--------------------------------------------------
+- Google Maps embed
+- Alamat lengkap
+- Jam operasional
+- Tombol:
+  [Buka Google Maps]
+  [Chat WhatsApp]
+  [Telepon]
+
+--------------------------------------------------
+9. FOOTER
+--------------------------------------------------
+- Logo Homie Cozie
+- Tagline
+- Sosial media (Instagram)
+- Copyright
+
+==================================================
+INTERAKTIVITAS & ANIMASI
+==================================================
+- Scroll reveal animation
+- Hover effect pada card & tombol
+- Smooth transition antar section
+- Loading ringan
+- Micro interaction yang halus
+
+==================================================
+RESPONSIVE DESIGN
+==================================================
+- Mobile-first
+- Optimal di:
+  - Smartphone
+  - Tablet
+  - Laptop
+  - Desktop
+- Menu mobile interaktif
+
+==================================================
+OUTPUT YANG DIHARAPKAN
+==================================================
+- Landing Page terlihat seperti dibuat oleh agency profesional
+- Siap digunakan client (bukan konsep mentah)
+- SEO friendly
+- Conversion-oriented
+- Mudah dikembangkan ke tahap production
+
+Hasil akhir harus terasa hangat, profesional, dan membuat pengunjung ingin datang langsung ke Homie Cozie.
